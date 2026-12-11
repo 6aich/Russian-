@@ -1,0 +1,301 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chernobyl — The Disaster That Changed Nuclear History</title>
+<style>
+:root{--ink:#17212b;--muted:#5d6b78;--paper:#f5f7f8;--card:#fff;--red:#b83232;--red2:#8f2525;--line:#dce3e7;--gold:#e7b84b;--green:#28765b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(125deg,#202c36,#3c4b55);color:white;padding:54px 22px 42px}
+.hero{max-width:1050px;margin:auto}
+.kicker{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:800;color:#f2c96e}
+h1{font-size:clamp(2.3rem,6vw,4.3rem);line-height:1.04;margin:12px 0 16px;max-width:800px}
+header p{max-width:720px;color:#e1e7eb;font-size:1.1rem;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.meta span{border:1px solid #71808a;border-radius:999px;padding:5px 12px;font-size:.85rem}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);box-shadow:0 3px 14px #17212b0c}
+.nav-inner{max-width:1100px;margin:auto;padding:10px 16px;display:flex;gap:8px;overflow-x:auto}
+nav button{white-space:nowrap;border:0;background:transparent;color:#45535e;padding:10px 13px;border-radius:9px;font-weight:700;cursor:pointer}
+nav button:hover,nav button.active{background:#f8e8e6;color:var(--red2)}
+main{max-width:1000px;margin:32px auto;padding:0 18px 70px}
+section.page{display:none;animation:fade .22s ease}
+section.page.active{display:block}
+@keyframes fade{from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:none}}
+h2{font-size:2rem;line-height:1.2;margin:0 0 12px}
+h3{font-size:1.25rem;margin:25px 0 8px}
+.lead{font-size:1.12rem;color:#43515d;max-width:800px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:22px;margin:18px 0;box-shadow:0 8px 24px #1b2a3508}
+.callout{border-left:4px solid var(--gold);background:#fff8e8;padding:15px 18px;border-radius:0 12px 12px 0;margin:20px 0}
+.redline{border-left-color:var(--red);background:#fff0ef}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:18px 0}
+.stat{background:#fff;border:1px solid var(--line);padding:18px;border-radius:14px}
+.stat strong{display:block;font-size:1.65rem;color:var(--red2);line-height:1.2}
+.stat span{color:var(--muted);font-size:.9rem}
+ul{padding-left:22px}
+li{margin:7px 0}
+table{width:100%;border-collapse:collapse;margin:15px 0;background:white;border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#edf1f3}
+.timeline{border-left:3px solid #d9b45d;margin:20px 0 20px 8px;padding-left:22px}
+.event{position:relative;margin:0 0 22px}
+.event:before{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--red);left:-29px;top:7px}
+.event strong{color:var(--red2)}
+.formula{font-family:Georgia,serif;background:#f0f3f5;padding:12px 16px;border-radius:10px;display:inline-block}
+.quiz-progress{height:8px;background:#e7ecef;border-radius:20px;overflow:hidden;margin:15px 0 22px}
+.quiz-progress div{height:100%;background:var(--green);width:0;transition:width .2s}
+.question{font-size:1.2rem;font-weight:750;margin:8px 0 16px}
+.option{display:block;width:100%;text-align:left;background:white;border:1px solid var(--line);padding:13px 15px;margin:9px 0;border-radius:11px;color:var(--ink);font:inherit;cursor:pointer}
+.option:hover{border-color:#aab8c1;background:#f8fafb}
+.option.selected{border:2px solid var(--green);background:#edf7f2}
+.option:disabled{cursor:default;opacity:1}
+.quiz-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.primary,.secondary{border:0;border-radius:10px;padding:11px 17px;font-weight:750;cursor:pointer;font:inherit}
+.primary{background:var(--red);color:white}.primary:hover{background:var(--red2)}
+.secondary{background:#e9eef1;color:#263640}
+textarea{width:100%;min-height:145px;padding:14px;border:1px solid #cbd5db;border-radius:12px;font:inherit;resize:vertical}
+.feedback{padding:13px 15px;border-radius:10px;background:#edf7f2;border-left:4px solid var(--green);margin-top:12px}
+.small{font-size:.9rem;color:var(--muted)}
+footer{background:#202c36;color:#dce4e8;padding:28px 20px}
+footer div{max-width:1000px;margin:auto}
+a{color:#9b2e2e}
+.sources a{display:block;margin:8px 0;overflow-wrap:anywhere}
+@media(max-width:600px){header{padding:38px 18px}main{margin-top:22px}.card{padding:17px}th,td{padding:9px;font-size:.92rem}}
+</style>
+</head>
+<body>
+<header>
+ <div class="hero">
+  <div class="kicker">Nuclear science • History • Engineering</div>
+  <h1>CHERNOBYL</h1>
+  <p>The 1986 nuclear disaster: what happened, why the reactor became unstable, how radiation affected people and the environment, and what engineers learned.</p>
+  <div class="meta"><span>26 April 1986</span><span>Reactor 4</span><span>Pripyat, Ukraine (then USSR)</span><span>INES Level 7</span></div>
+ </div>
+</header>
+<nav><div class="nav-inner" aria-label="Website sections">
+ <button class="active" data-page="overview">Overview</button>
+ <button data-page="sequence">What happened?</button>
+ <button data-page="physics">Nuclear physics</button>
+ <button data-page="radiation">Radiation</button>
+ <button data-page="people">People & impact</button>
+ <button data-page="after">Aftermath</button>
+ <button data-page="quiz">10-question quiz</button>
+</div></nav>
+<main>
+<section id="overview" class="page active">
+ <h2>1. The disaster at a glance</h2>
+ <p class="lead">Chernobyl was a nuclear power station in the Ukrainian Soviet Socialist Republic. On 26 April 1986, a test at Reactor 4 went catastrophically wrong. Explosions destroyed the reactor building and radioactive material spread into the environment.</p>
+ <div class="grid">
+  <div class="stat"><strong>26 April 1986</strong><span>Date of the accident</span></div>
+  <div class="stat"><strong>Reactor 4</strong><span>The unit that was destroyed</span></div>
+  <div class="stat"><strong>Level 7</strong><span>The highest level on the international nuclear event scale</span></div>
+ </div>
+ <div class="card">
+  <h3>Where did it happen?</h3>
+  <p>The power station was near the city of Pripyat, built to house plant workers and their families. Pripyat had around 49,000 residents and was evacuated after the accident.</p>
+  <p class="small">Chernobyl is the name commonly used for the disaster. The plant was near the smaller settlement of Pripyat, in present-day northern Ukraine.</p>
+ </div>
+ <div class="callout"><strong>The central lesson:</strong> a complex accident can emerge when risky operating conditions, design weaknesses, incomplete understanding and poor safety decisions combine. It was not simply one person's mistake.</div>
+</section>
+
+<section id="sequence" class="page">
+ <h2>2. What actually happened?</h2>
+ <p class="lead">The immediate context was a safety test. Engineers wanted to study whether a turbine that was slowing down could briefly provide electricity to essential equipment during a loss of external power.</p>
+ <div class="timeline">
+  <div class="event"><strong>Before the test</strong><br>Reactor 4 was brought into an unusual and unstable operating condition. The test was delayed, and the reactor's operating state became difficult to manage.</div>
+  <div class="event"><strong>Early hours of 26 April</strong><br>The test proceeded amid serious safety-system and operating-procedure problems. The reactor's power behaviour became dangerously unstable.</div>
+  <div class="event"><strong>About 1:23 a.m.</strong><br>A rapid power surge was followed by explosions that destroyed the reactor. The exact physical sequence involved steam pressure and other destructive processes.</div>
+  <div class="event"><strong>Following days</strong><br>Fires and the exposed, damaged reactor released radioactive material. Emergency crews responded, often without being fully informed about the hazards.</div>
+  <div class="event"><strong>27 April</strong><br>Residents of Pripyat began being evacuated, more than a day after the accident.</div>
+ </div>
+ <div class="card">
+  <h3>Why did the accident happen?</h3>
+  <ul>
+   <li>The RBMK reactor had important design weaknesses, including a dangerous positive void coefficient in the conditions of the test.</li>
+   <li>Its control-rod design had a flaw that contributed to the initial power surge.</li>
+   <li>The reactor was being operated in an unstable condition.</li>
+   <li>Safety rules, communication and the safety culture were inadequate.</li>
+  </ul>
+ </div>
+ <div class="callout redline"><strong>Important distinction:</strong> the disaster was not a nuclear bomb explosion. It was a reactor accident involving a destructive power surge, explosions, fires and radioactive releases.</div>
+</section>
+
+<section id="physics" class="page">
+ <h2>3. The nuclear physics</h2>
+ <p class="lead">To understand Chernobyl, start with nuclear fission: the splitting of a heavy atomic nucleus into smaller nuclei, releasing energy and additional neutrons.</p>
+ <div class="card">
+  <h3>How a chain reaction works</h3>
+  <ol>
+   <li>A neutron is absorbed by a uranium-235 nucleus.</li>
+   <li>The nucleus splits into smaller nuclei, releasing energy and more neutrons.</li>
+   <li>Those neutrons may cause further fission events.</li>
+   <li>In a power reactor, the chain reaction is controlled so heat can be produced steadily.</li>
+  </ol>
+  <p>The heat is used to produce steam, which turns a turbine connected to an electrical generator.</p>
+ </div>
+ <h3>What made the RBMK design dangerous?</h3>
+ <p>RBMK reactors used graphite as a neutron moderator and water as a coolant. Under the conditions involved in the accident, boiling water reduced neutron absorption while the graphite continued moderating neutrons. This could increase the rate of fission.</p>
+ <div class="callout"><strong>Positive void coefficient:</strong> a “void” is a pocket of steam in coolant. A positive void coefficient means that, under the relevant conditions, more steam can cause reactor reactivity to increase. That can create a positive feedback effect: more power produces more heat, which produces more steam, which can add reactivity.</div>
+ <p>The control rods also had a design feature that could briefly increase reactivity in parts of the core when they were first inserted. During the accident, this contributed to the rapid power surge.</p>
+ <h3>What is a feedback loop?</h3>
+ <p>A feedback loop occurs when a change produces effects that then influence the original change. Positive feedback amplifies the initial change; negative feedback tends to oppose it. In a nuclear reactor, engineers aim to ensure the system remains controllable and that protective systems can bring it to a safe state.</p>
+</section>
+
+<section id="radiation" class="page">
+ <h2>4. Radiation and radioactive material</h2>
+ <p class="lead">Radiation is energy travelling through space or matter. Radioactive atoms have unstable nuclei that transform and release particles or energy as they become more stable.</p>
+ <div class="grid">
+  <div class="stat"><strong>Alpha</strong><span>Relatively heavy particles; they do not penetrate intact outer skin easily.</span></div>
+  <div class="stat"><strong>Beta</strong><span>Fast-moving electrons or positrons; they penetrate further than alpha particles.</span></div>
+  <div class="stat"><strong>Gamma</strong><span>High-energy electromagnetic radiation that can penetrate deeply.</span></div>
+ </div>
+ <h3>Important radioactive isotopes released</h3>
+ <table><thead><tr><th>Isotope</th><th>Approximate half-life</th><th>Why it mattered</th></tr></thead><tbody>
+  <tr><td>Iodine-131</td><td>8 days</td><td>Can collect in the thyroid gland. It was especially important for thyroid exposure soon after the accident.</td></tr>
+  <tr><td>Caesium-137</td><td>30 years</td><td>Contaminated land and food chains; its radiation can remain a concern for decades.</td></tr>
+  <tr><td>Strontium-90</td><td>29 years</td><td>Can behave chemically like calcium and can enter bones if ingested.</td></tr>
+ </tbody></table>
+ <h3>Understanding half-life</h3>
+ <p>A radioactive half-life is the time it takes for half the radioactive atoms in a sample to decay. It does not mean all the material disappears after that time.</p>
+ <table><thead><tr><th>Time passed</th><th>Amount remaining (starting with 100 units)</th></tr></thead><tbody>
+  <tr><td>0 half-lives</td><td>100</td></tr><tr><td>1 half-life</td><td>50</td></tr><tr><td>2 half-lives</td><td>25</td></tr><tr><td>3 half-lives</td><td>12.5</td></tr><tr><td>4 half-lives</td><td>6.25</td></tr>
+ </tbody></table>
+ <p class="small">These are simplified calculations for a single isotope in a closed sample. Real environmental contamination involves mixtures of substances and many pathways.</p>
+</section>
+
+<section id="people" class="page">
+ <h2>5. People and the human impact</h2>
+ <p class="lead">The disaster affected plant workers, firefighters, nearby residents and people living across contaminated regions. The health effects depended on the type, amount and timing of exposure.</p>
+ <div class="grid">
+  <div class="stat"><strong>134</strong><span>Workers and emergency responders diagnosed with acute radiation sickness</span></div>
+  <div class="stat"><strong>28</strong><span>Of those 134 died within the first three months</span></div>
+  <div class="stat"><strong>~49,000</strong><span>People lived in Pripyat before its evacuation</span></div>
+ </div>
+ <div class="card">
+  <h3>Evacuation and long-term health</h3>
+  <p>About 116,000 people were evacuated from the most contaminated areas in 1986. In later years, roughly 220,000 more people were relocated.</p>
+  <p>Exposure to radioactive iodine in childhood was associated with a substantial increase in thyroid cancer in affected populations. Other long-term effects are more difficult to measure because health is influenced by many factors.</p>
+ </div>
+ <div class="callout"><strong>Radiation dose matters.</strong> The effects of radiation are not identical for everyone. They depend on dose, exposure route, duration, age and the particular radioactive material.</div>
+</section>
+
+<section id="after" class="page">
+ <h2>6. The aftermath</h2>
+ <p class="lead">The damaged reactor needed to be isolated, the surrounding area managed and the causes of the accident investigated. The consequences reshaped nuclear safety around the world.</p>
+ <div class="card">
+  <h3>Containing Reactor 4</h3>
+  <p>A large shelter, often called the sarcophagus, was built over the destroyed reactor in 1986. It was intended as a temporary containment structure.</p>
+  <p>A much larger steel arch, the <strong>New Safe Confinement</strong>, was later moved into position over the old shelter. It was designed to contain radioactive material and support future dismantling work.</p>
+ </div>
+ <h3>What about wildlife?</h3>
+ <p>Wildlife has returned to parts of the Chernobyl exclusion zone, including animals such as wolves, deer and Przewalski's horses. This is scientifically interesting, but it does not mean radiation is harmless. Animal populations are affected by many factors, and contamination remains in parts of the region.</p>
+ <h3>What changed in nuclear safety?</h3>
+ <ul>
+  <li>Greater international cooperation and information sharing about nuclear accidents.</li>
+  <li>More attention to reactor design, safety analysis and independent oversight.</li>
+  <li>Improved emergency planning, monitoring and communication.</li>
+  <li>A stronger focus on safety culture: people must be able to raise concerns and stop unsafe work.</li>
+ </ul>
+ <div class="callout"><strong>The lasting lesson:</strong> nuclear safety depends on sound engineering, reliable protective systems, honest communication, careful procedures and a culture that puts safety first.</div>
+</section>
+
+<section id="quiz" class="page">
+ <h2>7. Chernobyl knowledge test</h2>
+ <p class="lead">Ten questions, from the history to the science. Questions 1–9 are multiple choice. Question 10 is your own engineering response.</p>
+ <div class="card">
+  <div class="small" id="progressText">Question 1 of 10</div>
+  <div class="quiz-progress"><div id="progressBar"></div></div>
+  <div id="quizArea"></div>
+  <div class="quiz-actions">
+   <button class="primary" id="nextBtn">Check answer</button>
+   <button class="secondary" id="restartBtn">Restart quiz</button>
+  </div>
+  <div id="result" aria-live="polite"></div>
+ </div>
+</section>
+</main>
+<footer><div>
+ <strong>Keep investigating.</strong>
+ <p class="small" style="color:#c7d1d7">This learning site is a concise introduction. Historical figures are approximate and may vary slightly between sources and definitions.</p>
+ <div class="sources">
+  <strong>Further reading</strong>
+  <a href="https://www.iaea.org/topics/chernobyl" target="_blank" rel="noopener">International Atomic Energy Agency — Chernobyl</a>
+  <a href="https://www.who.int/health-topics/chernobyl" target="_blank" rel="noopener">World Health Organization — Chernobyl</a>
+  <a href="https://www.unscear.org/unscear/en/areas-of-work/chernobyl.html" target="_blank" rel="noopener">UNSCEAR — Chernobyl accident assessments</a>
+  <a href="https://www.iaea.org/publications/5239/the-chernobyl-accident-updating-of-insag-1" target="_blank" rel="noopener">IAEA — The Chernobyl Accident: Updating of INSAG-1</a>
+ </div>
+</div></footer>
+<script>
+const pages=[...document.querySelectorAll('section.page')];
+const navButtons=[...document.querySelectorAll('nav button')];
+function showPage(id){
+ pages.forEach(p=>p.classList.toggle('active',p.id===id));
+ navButtons.forEach(b=>b.classList.toggle('active',b.dataset.page===id));
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+navButtons.forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+
+const questions=[
+ {q:"When did the Chernobyl disaster happen?",opts:["26 April 1986","26 April 1976","26 May 1986","26 April 1996"],a:0,why:"The accident at Reactor 4 occurred in the early hours of 26 April 1986."},
+ {q:"What was the main purpose of the test being carried out at Reactor 4?",opts:["To test a turbine's ability to provide temporary electrical power","To test a new type of nuclear fuel","To measure radiation in Pripyat","To test a new cooling tower"],a:0,why:"The test examined whether the slowing turbine could briefly supply electricity to essential equipment after a loss of external power."},
+ {q:"Which process releases energy in a conventional nuclear power reactor?",opts:["Chemical combustion","Nuclear fission","Nuclear fusion","Radioactive condensation"],a:1,why:"Fission splits heavy atomic nuclei, releasing energy and neutrons."},
+ {q:"What does a positive void coefficient mean in the relevant RBMK conditions?",opts:["More steam can increase reactor reactivity","More steam always stops the chain reaction","The reactor produces no heat when water boils","The coolant becomes radioactive instantly"],a:0,why:"Under the conditions involved, steam bubbles reduced neutron absorption and could increase reactivity."},
+ {q:"Which design feature also contributed to the rapid power surge?",opts:["A flaw in the control-rod design","A shortage of graphite in the moderator","A turbine made from uranium","A failure of the electrical grid in Europe"],a:0,why:"The control rods had a design feature that could initially add reactivity in parts of the core as they were inserted."},
+ {q:"Which radioactive isotope was especially important for thyroid exposure after the accident?",opts:["Caesium-137","Iodine-131","Strontium-90","Uranium-238"],a:1,why:"Iodine-131 can accumulate in the thyroid gland. Its half-life is about eight days."},
+ {q:"What is the half-life of caesium-137 approximately?",opts:["8 days","2 years","30 years","300 years"],a:2,why:"Caesium-137 has a half-life of approximately 30 years."},
+ {q:"What happened to the residents of Pripyat?",opts:["They were evacuated after the accident","They moved into the power station","They were all evacuated before the test","The city became the new plant headquarters"],a:0,why:"Pripyat's evacuation began on 27 April 1986, more than a day after the accident."},
+ {q:"What is the New Safe Confinement?",opts:["A protective structure built over the old shelter around Reactor 4","A new reactor built beside Pripyat","A hospital for emergency workers","An underground train station"],a:0,why:"The New Safe Confinement is a large steel arch designed to contain the damaged reactor area and support future work."},
+ {q:"What would you do as an engineer to stop the catastrophe?",open:true}
+];
+let current=0,answers=Array(questions.length).fill(null),checked=false;
+const area=document.getElementById('quizArea'),next=document.getElementById('nextBtn'),result=document.getElementById('result');
+function renderQuestion(){
+ const q=questions[current];checked=false;
+ document.getElementById('progressText').textContent=`Question ${current+1} of ${questions.length}`;
+ document.getElementById('progressBar').style.width=`${current/questions.length*100}%`;
+ result.innerHTML='';
+ if(q.open){
+  area.innerHTML=`<div class="question">${q.q}</div><p class="small">This is an open-ended engineering challenge. There can be several thoughtful answers. Explain how you would make the reactor safer, improve decisions or prevent unsafe conditions.</p><textarea id="finalAnswer" placeholder="Write your engineering response here...">${answers[current]||''}</textarea>`;
+  next.textContent="Finish quiz";
+ }else{
+  area.innerHTML=`<div class="question">${q.q}</div>`+q.opts.map((o,i)=>`<button class="option ${answers[current]===i?'selected':''}" data-option="${i}">${String.fromCharCode(65+i)}. ${o}</button>`).join('');
+  area.querySelectorAll('.option').forEach(btn=>btn.addEventListener('click',()=>{
+   if(checked)return;answers[current]=Number(btn.dataset.option);
+   area.querySelectorAll('.option').forEach(x=>x.classList.toggle('selected',x===btn));
+  }));
+  next.textContent=current===questions.length-1?"Finish quiz":"Check answer";
+ }
+}
+function finishQuiz(){
+ const score=questions.slice(0,9).reduce((s,q,i)=>s+(answers[i]===q.a?1:0),0);
+ document.getElementById('progressBar').style.width='100%';
+ document.getElementById('progressText').textContent='Quiz complete';
+ area.innerHTML=`<h3>Your result: ${score} / 9</h3><p>You completed the nine knowledge questions and the engineering challenge.</p><div class="feedback"><strong>Your answer to Question 10:</strong><p style="white-space:pre-wrap">${escapeHTML(answers[9]||'No written response submitted.')}</p><p>Engineering thinking to consider: safe reactor design, independent safety systems, clear operating limits, honest communication, staff training, independent oversight and the authority to stop an unsafe test.</p></div><h3>Review your answers</h3>`+questions.slice(0,9).map((q,i)=>`<div class="card"><strong>${i+1}. ${q.q}</strong><p>${answers[i]===q.a?'✓ Correct':'✗ Your answer: '+(answers[i]===null?'Not answered':q.opts[answers[i]])}</p><p class="small">Answer: ${q.opts[q.a]}. ${q.why}</p></div>`).join('');
+ next.style.display='none';
+}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+next.addEventListener('click',()=>{
+ if(current===9){
+  const field=document.getElementById('finalAnswer');answers[9]=field?field.value.trim():answers[9];
+  finishQuiz();return;
+ }
+ if(answers[current]===null){result.innerHTML='<p class="small" style="color:#a12d2d">Choose an answer first.</p>';return;}
+ checked=true;
+ const q=questions[current],correct=answers[current]===q.a;
+ result.innerHTML=`<div class="feedback"><strong>${correct?'Correct!':'Not quite.'}</strong> ${q.why}</div>`;
+ area.querySelectorAll('.option').forEach((b,i)=>{b.disabled=true;if(i===q.a)b.style.borderColor='var(--green)';});
+ next.textContent='Next question';
+ next.onclick=()=>{current++;renderQuestion();next.onclick=null;};
+});
+document.getElementById('restartBtn').addEventListener('click',()=>{
+ current=0;answers=Array(questions.length).fill(null);next.style.display='';next.onclick=null;renderQuestion();
+});
+renderQuestion();
+</script>
+</body>
+</html>'''
+
+
